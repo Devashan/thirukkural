@@ -66,3 +66,17 @@ remaining commentary-backed draft meanings, sourced English headings for all
 review warnings remain intact. See [the metadata source and seven reading
 decisions](docs/reader-metadata-2026-10-28.md). Earlier snapshots remain
 unchanged.
+
+### Validate the development snapshots
+
+Run the same checks as the meaning-revision CI workflow from the repository
+root with Python 3.12:
+
+```sh
+python3 tools/validate_meaning_revision.py
+python3 tools/validate_complete_corpus.py
+```
+
+The first checks the 27 October revision and its 15 added meanings. The second
+checks the 28 October snapshot for all 1,330 draft meanings, 133 English
+chapter headings and 10 sourced iyals.
