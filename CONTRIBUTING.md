@@ -9,6 +9,8 @@ Thank you for helping make the Thirukkural easier to access and study. This is a
 3. For a pull request, change only the relevant data, rules or documentation; include a fixture or comparison when a transliteration rule changes.
 4. Wait for maintainer review before a correction enters a versioned release. Additional Tamil-language review may be required for textual readings and pronunciation spellings.
 
+For changes to the development corpus, run the [snapshot validation checks](README.md#validate-the-development-snapshots) before opening your pull request. If a correction supersedes an immutable development batch, put it in a new versioned batch so consumers can still use the original.
+
 Please do not paste copyrighted modern translations or commentaries, personal information, or large third-party data dumps. Contact the maintainer first if you want to contribute an original English explanation or another substantial work: author credit, review and permission for a clear open licence must be agreed before publication. Do not submit text written by someone else without evidence of permission.
 
 Generated romanisation is rebuilt from the source and shared rules. Report a bad output with input and expected reading; avoid editing a single generated verse without an underlying rule or documented exception that can be reviewed.
